@@ -1,8 +1,8 @@
 {
-  "name": "liquidated-synth",
+  "name": "hyperliquid-flow-synth",
   "version": "0.1.0",
   "private": true,
-  "description": "Hyperliquid trade-driven Tone.js synth.",
+  "description": "Hyperliquid trade flow synth.",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "start": "vite --host 0.0.0.0",
